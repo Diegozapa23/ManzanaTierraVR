@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3ece627ab0d56d469b440f0327c9f59, type: 3}
+  m_Name: ContentLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::ManzanaTierra.ContentLibrary
+  roomWall: {fileID: 2100000, guid: b4202fa0e86c97647b6dd9f1589fdac1, type: 2}
+  roomFloor: {fileID: 2100000, guid: 5da58ed8c88fcb34db136356245e251f, type: 2}
+  pedestal: {fileID: 2100000, guid: aade6a91fbecb9f4a953bc92e7e00463, type: 2}
+  blobShadow: {fileID: 2100000, guid: 551ea3922d3e12b43ba2f6a2d2a24955, type: 2}
+  appleSkin: {fileID: 2100000, guid: d59b625e3f0aac94c92cba05bc6afb4d, type: 2}
+  applePulp: {fileID: 2100000, guid: cf284d7b580f69a4b9015bd7a197172f, type: 2}
+  appleSeed: {fileID: 2100000, guid: 3790ffbf67c78084da3cf981a02fa672, type: 2}
+  stem: {fileID: 2100000, guid: 529cf8190f0dfc3458c09b290feea8c0, type: 2}
+  leaf: {fileID: 2100000, guid: db070388c94116b4289935fb99b586a9, type: 2}
+  particle: {fileID: 2100000, guid: e70833e63add2c549ba9022579d17aaf, type: 2}
+  molecule: {fileID: 2100000, guid: 3cc712da16cbf6745a7cc08aefd50dd7, type: 2}
+  crustSurface: {fileID: 2100000, guid: 41627a92dffc9c24991bfd0adfb57452, type: 2}
+  crustCut: {fileID: 2100000, guid: 6630dfe0ca28d874da66cc971878d027, type: 2}
+  mantle: {fileID: 2100000, guid: 6e61ecda259b141409870606243ff128, type: 2}
+  outerCore: {fileID: 2100000, guid: 9b933001fb47d9b4f8e7fbf25f90f25c, type: 2}
+  innerCore: {fileID: 2100000, guid: bfbe6375f75757640a43ff9011df4d16, type: 2}
+  atmosphere: {fileID: 2100000, guid: d47a7c0c259831f44a7fa7574ddaf916, type: 2}
+  labelBackground: {fileID: 2100000, guid: cd3a1afddef9015499a9cac85176c24b, type: 2}
+  line: {fileID: 2100000, guid: ca9e9fe8b8372f241ad06f9ce0d4fdd1, type: 2}
+  button: {fileID: 2100000, guid: 400430a1165316947b04af705aada350, type: 2}
+  labelBackgroundTexture: {fileID: 2800000, guid: bf687f8c70540c34bb67575ab259e1a2, type: 3}
+  blobShadowTexture: {fileID: 2800000, guid: 430202041e3e6b041a211df4eae85b86, type: 3}
+  labelFont: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
